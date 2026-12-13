@@ -24,9 +24,9 @@ Construyo aplicaciones completas, desde la interfaz hasta la base de datos, y la
 
 ## Con qué trabajo
 
-- **Frontend:** HTML, CSS, JavaScript, TypeScript, React, Tailwind CSS
-- **Backend:** Node.js, PHP, Python
-- **Bases de datos:** PostgreSQL, MariaDB
-- **Herramientas:** Git, GitHub Actions, Docker
+- **Frontend:** HTML, CSS, JavaScript, TypeScript, React, Tailwind CSS, Vite, diseño responsive, PWA
+- **Backend:** Node.js, Express, Fastify, PHP, Python, FastAPI, API REST
+- **Bases de datos:** SQL, PostgreSQL, MySQL, MariaDB
+- **Pruebas y despliegue:** Vitest, pruebas automáticas, Git, GitHub Actions, Docker
 
 He desarrollado estos proyectos con ayuda de herramientas de inteligencia artificial.
