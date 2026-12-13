@@ -4,11 +4,11 @@
 
 Construyo aplicaciones completas, desde la interfaz hasta la base de datos, y las publico para que se puedan probar. Cuido que funcionen bien en el móvil y las acompaño de pruebas automáticas y documentación.
 
-🔎 **Busco empresa para hacer las prácticas a partir de febrero o marzo de 2027.**
+🔎 **Busco empresa para hacer las prácticas entre marzo y junio de 2027.**
 
 📫 Escríbeme por **[LinkedIn](https://www.linkedin.com/in/ilyas-benbraitit-karim-81693a452)**.
 
-> **In English:** second-year web development student, mainly interested in frontend. Looking for an internship starting February–March 2027.
+> **In English:** second-year web development student, mainly interested in frontend. Looking for an internship from March to June 2027.
 
 ## Proyectos
 
